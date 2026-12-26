@@ -675,21 +675,7 @@
 
 
   /* ---------- pilihan penebusan ---------- */
-  var redeemOptions = [
-    ["🍜", "Seblak Level 5"],
-    ["🧋", "Boba Jumbo"],
-    ["🍥", "Mie Ayam Bakso"],
-    ["🍦", "Es Krim"],
-    ["🌇", "Jalan Sore"],
-    ["🎬", "Nonton Film Pilihanmu"],
-    ["💸", "Transfer Uang Jajan"],
-    ["👩\u200d🍳", "Dimasakin Menu Favoritmu"],
-    ["📞", "Call 1 Jam"],
-    ["🌙", "Sleep Call"],
-    ["📹", "Video Call"],
-    ["😤", "Bebas Ngambek Sekali"],
-    ["🤗", "Peluk Gratis"]
-  ];
+  var redeemOptions = [["📹", "Video call"], ["❓", "Mau apa?"], ["🙏", "Minta maaf aja"], ["🌸", "Bunga"], ["🧸", "Boneka"]];
   var redeemGrid = document.getElementById("redeemGrid");
   var waNumber = (params.get("wa") || "6285692729710").replace(/[^0-9]/g, "");
   redeemOptions.forEach(function(opt, idx){
